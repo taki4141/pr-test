@@ -1,3 +1,6 @@
+# small change for pull request
+
+
 def calculate_average(numbers):
     if not numbers:
         return 0
