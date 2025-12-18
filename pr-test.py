@@ -1,3 +1,5 @@
+# branch change 1
+
 def calculate_average(numbers):
     if not numbers:
         return 0
